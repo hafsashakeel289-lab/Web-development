@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KidKinder - About Us</title>
+
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+
+        header {
+            background: #ffffff;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, .1);
+        }
+
+        .navbar-brand {
+            font-size: 28px;
+            font-weight: 700;
+            color: #0099a8 !important;
+        }
+        
+
+        .hero-section {
+            background: #0fa3b8;
+            padding: 120px 0;
+            text-align: center;
+            color: #fff;
+        }
+
+        .hero-title {
+            font-size: 60px;
+            font-weight: 700;
+        }
+
+        .breadcrumb {
+            justify-content: center;
+        }
+
+        .breadcrumb a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        .breadcrumb-item.active {
+            color: #fff;
+        }
+
+        .join-btn {
+            background: #0fa3b8;
+            border-radius: 40px;
+            padding: 8px 18px;
+            color: #fff;
+        }
+
+        .join-btn:hover {
+            background: #3bc9db;
+            color: yellow;
+        }
+         /* .nav-link:hover{
+      color: brown;
+    } */
+     /* Navbar links hover */
+.navbar-nav .nav-link {
+  color: #333;
+  transition: 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: red;   /* hover color */
+}
+
+
+        body {
+            background-color: #f8f9fa;
+            font-family: Arial, sans-serif;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title span {
+            color: #1aa6b7;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .section-title h2 {
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .form-control {
+            padding: 12px;
+            margin-bottom: 15px;
+        }
+
+        .send-btn {
+            background-color: #1aa6b7;
+            color: white;
+            border-radius: 25px;
+            padding: 10px 30px;
+            border: none;
+        }
+
+        .contact-info i {
+            background-color: #1aa6b7;
+            color: white;
+            font-size: 20px;
+            padding: 15px;
+            border-radius: 50%;
+            margin-right: 15px;
+        }
+
+        .contact-info h5 {
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .contact-info p {
+            margin: 0;
+            color: #555;
+        }
+
+
+        .footer-area {
+            background: #043c4a;
+            color: #bfe8ef;
+            padding: 70px 0 20px;
+        }
+
+        .footer-title {
+            color: #9df2ff;
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 25px;
+        }
+
+        .footer-area p {
+            color: #bfe8ef;
+        }
+
+        .footer-links li {
+            list-style: none;
+            margin-bottom: 8px;
+        }
+
+        .footer-links a {
+            color: #bfe8ef;
+            text-decoration: none;
+        }
+
+        .footer-links a:hover {
+            color: #fff;
+        }
+
+        .social a {
+            display: inline-block;
+            width: 36px;
+            height: 36px;
+            line-height: 36px;
+            border-radius: 50%;
+            border: 1px solid #6bc7d3;
+            color: #9df2ff;
+            text-align: center;
+            margin-right: 7px;
+        }
+
+        .social a:hover {
+            background: #0fa3b8;
+            color: green;
+        }
+
+        .news-input {
+            border-radius: 6px;
+            border: none;
+            padding: 12px;
+            width: 100%;
+            margin-bottom: 10px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            border-radius: 30px;
+            padding: 10px;
+            background: #0fa3b8;
+            border: none;
+            color: white;
+            font-weight: 600;
+        }
+
+        .submit-btn:hover {
+            background: #0b8696;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #1b6e7f;
+            margin-top: 30px;
+            padding-top: 15px;
+            text-align: center;
+            color: #9df2ff;
+        }
+
+        .back-top {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            border: none;
+            background: #0fa3b8;
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="https://cdn-icons-png.flaticon.com/512/906/906343.png" width="35" class="me-2">
+                KidKinder
+            </a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="menu">
+                <ul class="navbar-nav mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="./about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./classess.html">Classes</a></li>
+
+                    <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                </ul>
+
+                <a href="#" class="btn join-btn ms-3">Join Class</a>
+            </div>
+        </nav>
+    </header>
+
+
+    <section class="hero-section">
+        <h1 class="hero-title">Contact Us</h1>
+
+        <nav>
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="#">Home</a></li>
+                <li class="breadcrumb-item active">Contact Us</li>
+            </ol>
+        </nav>
+    </section>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- incomplte -->
+    <div class="container my-5">
+
+        <!-- Title -->
+        <div class="section-title">
+            <span>GET IN TOUCH</span>
+            <h2>Contact Us For Any Query</h2>
+        </div>
+
+        <div class="row">
+
+            <!-- Left Form -->
+             <form>
+            <div class="col-md-7">
+                <input type="text" class="form-control" placeholder="Your Name">
+                <input type="email" class="form-control" placeholder="Your Email">
+                <input type="text" class="form-control" placeholder="Subject">
+                <textarea class="form-control" rows="6" placeholder="Message"></textarea>
+
+                <button class="send-btn mt-3">
+                    Send Message
+                </button>
+            </div>
+            </form>
+
+            <!-- Right Info -->
+            <div class="col-md-5">
+                <p class="text-muted">
+                    Labore sea amet kasd diam justo amet ut vero justo. Ipsum ut et kasd duo sit,
+                    ipsum sea et erat est dolore.
+                </p>
+
+                <div class="contact-info d-flex align-items-start mb-4">
+                    <i class="bi bi-geo-alt"></i>
+                    <div>
+                        <h5>Address</h5>
+                        <p>123 Street, New York, USA</p>
+                    </div>
+                </div>
+
+                <div class="contact-info d-flex align-items-start mb-4">
+                    <i class="bi bi-envelope"></i>
+                    <div>
+                        <h5>Email</h5>
+                        <p>info@example.com</p>
+                    </div>
+                </div>
+
+                <div class="contact-info d-flex align-items-start mb-4">
+                    <i class="bi bi-telephone"></i>
+                    <div>
+                        <h5>Phone</h5>
+                        <p>+012 345 67890</p>
+                    </div>
+                </div>
+
+                <div class="contact-info d-flex align-items-start">
+                    <i class="bi bi-clock"></i>
+                    <div>
+                        <h5>Opening Hours</h5>
+                        <p>Sunday - Friday<br>08:00 AM - 05:00 PM</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+
+    <br><br>
+
+    <footer class="footer-area">
+
+        <div class="container">
+            <div class="row gy-4">
+
+                <!-- Logo + About -->
+                <div class="col-lg-3 col-md-6">
+                    <h3 class="footer-title">
+                        <img src="https://cdn-icons-png.flaticon.com/512/906/906343.png" width="30"> KidKinder
+                    </h3>
+                    <p>
+                        Labore dolor amet ipsum ea, erat sit ipsum duo eos. Volup amet ea dolor
+                        magna dolor, elit rebun duo est sed diam elitr.
+                    </p>
+
+                    <div class="social mt-3">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <!-- Contact -->
+                <div class="col-lg-3 col-md-6">
+                    <h3 class="footer-title">Get In Touch</h3>
+                    <p><i class="fa fa-location-dot"></i> 123 Street, New York, USA</p>
+                    <p><i class="fa fa-envelope"></i> info@example.com</p>
+                    <p><i class="fa fa-phone"></i> +012 345 67890</p>
+                </div>
+
+                <!-- Links -->
+                <div class="col-lg-3 col-md-6">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links p-0">
+                        <li><a href="#"><i class="fa fa-angle-right"></i> Home</a></li>
+                        <li><a href="#"><i class="fa fa-angle-right"></i> About Us</a></li>
+                        <li><a href="#"><i class="fa fa-angle-right"></i> Our Classes</a></li>
+                        <li><a href="#"><i class="fa fa-angle-right"></i> Our Teachers</a></li>
+                        <li><a href="#"><i class="fa fa-angle-right"></i> Our Blog</a></li>
+                        <li><a href="#"><i class="fa fa-angle-right"></i> Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter -->
+                <div class="col-lg-3 col-md-6">
+                    <h3 class="footer-title">Newsletter</h3>
+
+                    <input class="news-input" type="text" placeholder="Your Name">
+                    <input class="news-input" type="email" placeholder="Your Email">
+                    <button class="submit-btn">Submit Now</button>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                © Your Site Name. All Rights Reserved.
+                Designed by HTML Codex | Distributed by ThemeWagon
+            </div>
+
+        </div>
+
+        <button onclick="window.scrollTo({top:0, behavior:'smooth'});" class="back-top">
+            <i class="fa fa-arrow-up"></i>
+        </button>
+
+    </footer>
+
+    <!-- BOOTSTRAP JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
